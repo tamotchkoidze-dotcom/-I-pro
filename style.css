@@ -11,7 +11,8 @@ body {
   position: relative;
   width: 100%;
   max-width: 1366px !important;
-  min-height: 100vh;
+  min-height: 50vh;
+  zoom: 0.5;
   display: flex;
   flex-direction: column;
   margin: 0 auto;
