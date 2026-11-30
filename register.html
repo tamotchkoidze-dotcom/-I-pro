@@ -8,8 +8,8 @@
   <style>
     .registration-form { max-width: 680px; margin: 0 auto; }
     .registration-form label { display: block; margin: 14px 0 5px; font-weight: bold; color: #4a1036; }
-    .registration-form input, .registration-form textarea { width: 100%; padding: 11px; border: 1px solid #b98aa8; border-radius: 8px; font: inherit; }
-    .registration-form input:focus, .registration-form textarea:focus { outline: 2px solid #7a1f5c; outline-offset: 1px; }
+    .registration-form input { width: 100%; padding: 11px; border: 1px solid #b98aa8; border-radius: 8px; font: inherit; }
+    .registration-form input:focus { outline: 2px solid #7a1f5c; outline-offset: 1px; }
     .registration-form button { border: 0; font: inherit; margin-top: 18px; }
     .form-note, #form-status { margin-top: 14px; }
   </style>
@@ -35,21 +35,21 @@
         <h2>რეგისტრაცია / შეკვეთის მოთხოვნა</h2>
         <form class="card registration-form" id="registration-form">
           <label for="first-name">სახელი</label>
-          <input id="first-name" name="firstName" type="text" autocomplete="given-name" required maxlength="60">
+          <input id="first-name" name="firstName" type="text" autocomplete="given-name" required minlength="2" maxlength="60">
 
           <label for="last-name">გვარი</label>
-          <input id="last-name" name="lastName" type="text" autocomplete="family-name" required maxlength="60">
+          <input id="last-name" name="lastName" type="text" autocomplete="family-name" required minlength="2" maxlength="60">
 
           <label for="phone">ტელეფონის ნომერი</label>
-          <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="მაგ.: +995 555 12 34 56" pattern="[+]?[0-9 ()-]{9,20}" required>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="მაგ.: +995 555 12 34 56" pattern="[+]?[0-9 ()-]{9,20}" title="შეიყვანეთ ტელეფონის ნომერი, მინიმუმ 9 ციფრით" required>
 
           <label for="email">ელფოსტა</label>
           <input id="email" name="email" type="email" autocomplete="email" placeholder="მაგ.: example@gmail.com" required maxlength="254">
 
-          <label for="request">შეკვეთის/ღონისძიების დეტალები</label>
-          <textarea id="request" name="request" rows="4" maxlength="1000" placeholder="მიუთითეთ ღონისძიების თარიღი, ადგილი და თქვენთვის სასურველი მომსახურება"></textarea>
+          <label for="account-number">ანგარიშის ნომერი (IBAN)</label>
+          <input id="account-number" name="accountNumber" type="text" autocomplete="off" inputmode="text" placeholder="მაგ.: GE00XX0000000000000000" pattern="GE[0-9]{2}[A-Z]{2}[0-9]{16}" title="შეიყვანეთ ქართული IBAN ფორმატით: GE, 2 ციფრი, 2 ლათინური ასო და 16 ციფრი" required maxlength="22" autocapitalize="characters">
 
-          <p class="form-note">უსაფრთხოების მიზნით ამ ფორმაში არ შეიყვანოთ პირადი ნომერი, საბანკო ანგარიშის ნომერი, ბარათის მონაცემები ან პაროლი.</p>
+          <p class="form-note">ანგარიშის ნომერი ფინანსური ინფორმაციაა — შეიყვანეთ მხოლოდ იმ შემთხვევაში, თუ მისი შეგროვება ნამდვილად საჭიროა. ეს გვერდი ამჟამად მხოლოდ ველებს ამოწმებს და მონაცემებს არ აგზავნის ან ინახავს.</p>
           <button class="btn" type="submit">ფორმის შემოწმება</button>
           <p id="form-status" role="status" aria-live="polite"></p>
         </form>
@@ -65,7 +65,7 @@
   document.getElementById('registration-form').addEventListener('submit', function (event) {
     event.preventDefault();
     if (!this.reportValidity()) return;
-    document.getElementById('form-status').textContent = 'ფორმა სწორად არის შევსებული, თუმცა მონაცემების გაგზავნა ჯერ არ არის ჩართული. საიტს სჭირდება დაცული სერვერი ან ფორმის სანდო სერვისი.';
+    document.getElementById('form-status').textContent = 'ყველა ველი სწორად არის შევსებული. მონაცემების გაგზავნა ჯერ ჩართული არ არის.';
   });
 </script>
 </body>
