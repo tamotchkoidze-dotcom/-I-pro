@@ -247,6 +247,85 @@ a {
   }
 }
 
+.registration-card {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.registration-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  cursor: url("images/red-cursor.svg") 2 2, auto;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+
+  label {
+    color: $primary-dark;
+    font-weight: bold;
+  }
+
+  input {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 12px;
+    border: 1px solid #b98aa8;
+    border-radius: 8px;
+    background-color: $white;
+    color: $text;
+    font: inherit;
+    cursor: url("images/red-cursor.svg") 2 2, auto;
+
+    &:focus {
+      outline: 3px solid rgba(122, 31, 92, 0.2);
+      border-color: $primary;
+    }
+
+    &:user-invalid:not(:focus) {
+      border-color: #b42318;
+    }
+  }
+}
+
+.field-hint,
+.form-notice {
+  margin: 0;
+  font-size: 14px;
+}
+
+.form-notice {
+  padding: 12px;
+  border-radius: 8px;
+  background-color: #fff4d6;
+  color: $primary-dark;
+}
+
+.form-submit,
+.form-status {
+  grid-column: 1 / -1;
+}
+
+.form-submit {
+  justify-self: start;
+  border: 0;
+  font: inherit;
+  cursor: url("images/red-cursor.svg") 2 2, auto;
+}
+
+.form-status {
+  margin: 0;
+  color: $primary-dark;
+  font-weight: bold;
+
+  &:empty {
+    display: none;
+  }
+}
+
 .site-footer {
   background-color: $primary-dark;
   color: $white;
@@ -301,6 +380,10 @@ a {
     a {
       display: block;
     }
+  }
+
+  .registration-form {
+    grid-template-columns: 1fr;
   }
 }
 
