@@ -10,7 +10,6 @@ body {
 .page-scale {
   position: relative;
   width: 100%;
-  max-width: 1366px !important;
   min-height: 50vh;
   zoom: 0.5;
   display: flex;
