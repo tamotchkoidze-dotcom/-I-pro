@@ -19,26 +19,17 @@ body {
 
 .page-scale {
   position: relative;
-  width: calc(100% - 24px);
-  max-width: 760px;
+  width: 100%;
+  max-width: 100%;
   min-height: 100vh;
-  margin: 0 auto;
+  margin: 0;
   background: var(--pink-light);
   display: flex;
   flex-direction: column;
   box-shadow: 0 0 18px rgba(74, 16, 54, 0.08);
 }
 
-.resize-edge {
-  position: absolute;
-  top: 0;
-  right: -12px;
-  width: 12px;
-  height: 100%;
-  cursor: ew-resize;
-  z-index: 1000;
-  touch-action: none;
-}
+.resize-edge { display: none; }
 
 main { flex: 1; }
 img { max-width: 100%; }
@@ -46,7 +37,7 @@ a { color: inherit; text-decoration: none; }
 
 .container {
   width: calc(100% - 24px);
-  max-width: 760px;
+  max-width: 100%;
   margin: 0 auto;
 }
 
