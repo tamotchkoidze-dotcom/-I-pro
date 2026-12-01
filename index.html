@@ -32,7 +32,7 @@
     <section class="hero" id="about">
       <div class="container">
         <h1>საქართველოს და მსოფლიოს ყველაზე ივენთების მოწყობა</h1>
-        <p>„დაუვიწყარი ივენთი!“ გეხმარებათ თქვენი განსაკუთრებული დღის იდეალურად ორგანიზებულ ღონისძიებად — ემოციური, სასიამოვნო და დაუვიწყარი მომენტებით.</p>
+        <p>„დაუვიწყარი ივენთი!“ გეხმარებათ თქვენი განსაკუთრებული დღის იდეალურად მოწყობაში.</p>
         <a class="btn pulse" href="events.html">ნახეთ ჩვენი ივენთები</a>
       </div>
     </section>
@@ -41,7 +41,7 @@
       <div class="container about">
         <div class="about-box card">
           <h2>ჩვენს შესახებ</h2>
-          <p>ჩვენ ვართ გუნდი, რომელიც ქმნის უნიკალურ ატმოსფეროს ქორწილებისთვის, დაბადების დღემდებისა და წვეულებებისთვის.</p>
+          <p>ჩვენ ვართ გუნდი, რომელიც ქმნის უნიკალურ ატმოსფეროს ქორწილებისთვის, სადღესასწაულო პროგრამებისთვის და სხვა განსაკუთრებული ღონისძიებისთვის.</p>
           <p>ჩვენი მიზანია, თითოეული ღონისძიება გახდეს თბილი, ლამაზი და მართლაც დაუვიწყარი.</p>
         </div>
         <div class="grid">
@@ -58,35 +58,7 @@
       <p><strong>დაუვიწყარი ივენთი!</strong></p>
     </div>
   </footer>
-  <div class="resize-edge" id="resizeHandle" title="გაწიე გვერდის სიგანე" aria-label="გვერდის სიგანის შეცვლა"></div>
 </div>
 <script src="bootstrap/bootstrap.bundle.min.js"></script>
-<script>
-(function () {
-  var handle = document.getElementById('resizeHandle');
-  var page = document.querySelector('.page-scale');
-  var dragging = false;
-
-  function setWidth(clientX) {
-    var rect = page.getBoundingClientRect();
-    var width = Math.min(window.innerWidth - 24, Math.max(320, clientX - rect.left));
-    page.style.maxWidth = width + 'px';
-  }
-
-  handle.addEventListener('pointerdown', function (e) {
-    dragging = true;
-    handle.setPointerCapture(e.pointerId);
-  });
-  handle.addEventListener('pointermove', function (e) {
-    if (dragging) setWidth(e.clientX);
-  });
-  function stop(e) {
-    dragging = false;
-    try { handle.releasePointerCapture(e.pointerId); } catch (err) {}
-  }
-  handle.addEventListener('pointerup', stop);
-  handle.addEventListener('pointercancel', stop);
-})();
-</script>
 </body>
 </html>
