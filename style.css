@@ -196,25 +196,31 @@ a { color: inherit; text-decoration: none; }
 .pulse { animation: pulse 2s infinite; }
 @keyframes pulse { 50% { transform: scale(1.03); } }
 
-@media (max-width: 767px) {
+/* Show the collapsible hamburger navigation on tablets and phones. */
+@media (max-width: 1024px) {
   .container { width: calc(100% - 24px); }
   .site-header { height: auto; }
   .nav-wrap { height: auto; min-height: 65px; flex-wrap: wrap; }
   .nav-toggle {
     display: flex;
-    width: 38px;
-    height: 38px;
+    width: 42px;
+    height: 42px;
+    padding: 9px;
     border: 0;
     background: transparent;
     flex-direction: column;
     justify-content: center;
     gap: 5px;
+    cursor: pointer;
   }
-  .nav-toggle span { display: block; height: 3px; background: white; }
+  .nav-toggle span { display: block; width: 100%; height: 3px; background: white; border-radius: 2px; }
   .navbar-collapse { display: none; flex-basis: 100%; }
   .navbar-collapse.show { display: block; }
   .nav { flex-direction: column; align-items: stretch; width: 100%; padding: 8px 0; }
   .nav a { text-align: center; }
+}
+
+@media (max-width: 767px) {
   .hero h1 { font-size: 28px; }
   .grid { grid-template-columns: 1fr; }
   .about > .grid { min-height: auto; }
