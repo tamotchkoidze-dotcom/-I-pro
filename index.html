@@ -3,76 +3,86 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>დაუვიწყარი ივენთი!</title>
-  <link href="bootstrap/bootstrap.min.css" rel="stylesheet">
+  <title>MARMENIO</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="page-scale">
-  <header class="site-header navbar">
-    <div class="container nav-wrap">
-      <a class="logo" href="index.html">დაუვიწყარი <span>ივენთი!</span></a>
-      <button class="nav-toggle navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main-nav" aria-controls="main-nav" aria-expanded="false" aria-label="მენიუს გახსნა">
-        <span></span><span></span><span></span>
-      </button>
-      <div class="collapse navbar-collapse" id="main-nav">
-        <ul class="nav navbar-nav ms-md-auto">
-          <li><a href="index.html" aria-current="page">ჩვენს შესახებ</a></li>
-          <li><a href="events.html">ივენთები</a></li>
-          <li><a href="registration.html">რეგისტრაცია</a></li>
-          <li><a href="singers.html">მომღერლები</a></li>
-          <li><a href="dancers.html">მოცეკვავეები</a></li>
-          <li><a href="contact.html">კონტაქტი</a></li>
-        </ul>
-      </div>
-    </div>
+  <header class="marmenio-header">
+    <a class="brand" href="index.html"><span>M</span>ARMENIO</a>
+    <button class="menu-toggle" type="button" aria-label="მენიურჩვენები" aria-controls="main-nav" aria-expanded="false"><i></i><i></i><i></i></button>
+    <nav class="main-nav" id="main-nav">
+      <a href="index.html" aria-current="page">მთავარი</a>
+      <a href="#collections">კოლექციები</a>
+      <a href="singers.html">პროდუქტები</a>
+      <a href="events.html">ჩვენ შესახებ</a>
+      <a href="contact.html">კონტაქტი</a>
+      <a href="registration.html">რეგისტრაცია</a>
+    </nav>
   </header>
 
   <main>
-    <section class="hero" id="about">
-      <div class="container">
-        <h1>საქართველოს და მსოფლიოს ყველაზე ივენთების მოწყობა</h1>
-        <p>„დაუვიწყარი ივენთი!“ გეხმარებათ თქვენი განსაკუთრებული დღის იდეალურად მოწყობაში.</p>
-        <a class="btn pulse" href="events.html">ნახეთ ჩვენი ივენთები</a>
+    <section class="hero-candy">
+      <div class="hero-overlay">
+        <p class="eyebrow">Fresh New</p>
+        <h1>Just for <em>Charity</em></h1>
+        <a class="shop-button" href="#collections">Explore <b>→</b></a>
       </div>
     </section>
 
-    <section class="section" aria-label="სერვისების სწრაფი ბმულები">
-      <div class="container">
-        <h2>აირჩიეთ სასურველი განყოფილება</h2>
-        <nav class="d-flex flex-wrap justify-content-center gap-2" aria-label="სერვისების განყოფილებები">
-          <a class="btn" href="events.html">დეკორაცია</a>
-          <a class="btn" href="singers.html">მომღერალი</a>
-          <a class="btn" href="dancers.html">მოცეკვავე</a>
-          <a class="btn" href="events.html">ბარი ან ზალა</a>
-          <a class="btn" href="registration.html">რეგისტრაცია</a>
-          <a class="btn" href="contact.html">კონტაქტი</a>
-        </nav>
+    <section class="pink-strip" id="collections">
+      <h2>კოლექციები</h2>
+      <div class="collection-grid">
+        <article><div class="product-art art-pink"><span>✿</span></div><h3>Pink Collection</h3></article>
+        <article><div class="product-art art-blue"><span>✿</span></div><h3>Blue Collection</h3></article>
+        <article><div class="product-art art-green"><span>✿</span></div><h3>Green Collection</h3></article>
       </div>
     </section>
 
-    <section class="section">
-      <div class="container about">
-        <div class="about-box card">
-          <h2>ჩვენს შესახებ</h2>
-          <p>ჩვენ ვართ გუნდი, რომელიც ქმნის უნიკალურ ატმოსფეროს ქორწილებისთვის, სადღესასწაულო პროგრამებისთვის და სხვა განსაკუთრებული ღონისძიებებისთვის.</p>
-          <p>ჩვენი მიზანია, თითოეული ღონისძიება გახდეს თბილი, ლამაზი და მართლაც დაუვიწყარი.</p>
-        </div>
-        <div class="grid">
-          <div class="card"><div class="icon">💍</div><h3>ქორწილები</h3><p>რომანტიკული და დახვეწილი გარემო.</p></div>
-          <div class="card"><div class="icon">🎉</div><h3>სადღესასწაულო</h3><p>მხიარული და ხალხმრავალი ივენთები.</p></div>
-          <div class="card"><div class="icon">✨</div><h3>დეკორაცია</h3><p>ყვავილები და თემატური გაფორმება.</p></div>
-        </div>
+    <section class="featured">
+      <div>
+        <p class="eyebrow dark">Premium Collection</p>
+        <h2>Sweet Inspiration</h2>
       </div>
+      <div class="featured-grid">
+        <article><div class="product-shot"><span class="candy candy-a">✦</span></div><h3>ნაყინის კოლექცია</h3><p>ფერადი და ორიგინალური დიზაინი</p></article>
+        <article><div class="product-shot"><span class="candy candy-b">❖</span></div><h3>ხელსაწყოების კოლექცია</h3><p>უნიკალური თანამედროვე აქსესუარები</p></article>
+      </div>
+    </section>
+
+    <section class="bow-banner">
+      <h2>MARMENIO MINDFUL COLLECTION</h2>
+      <p>გამოყავით თქვენი საყვარელი კომპლექტი</p>
+      <a href="events.html">შეგვკრიბე</a>
+    </section>
+
+    <section class="jewelry-section">
+      <h2>უნიკალური კოლექცია</h2>
+      <p>მინიმალისტური სამკაულები ყველა შემთხვევისთვის</p>
+      <div class="jewelry-grid">
+        <article><div class="jewel-box">♢</div><h3>წინადის ტოტემი</h3></article>
+        <article><div class="jewel-box blue">♢</div><h3>მოდერნ ტოტემი</h3></article>
+        <article><div class="jewel-box red">♢</div><h3>სულის ვარსკვლავი</h3></article>
+      </div>
+    </section>
+
+    <section class="pink-story">
+      <div class="story-image"><span>0</span></div>
+      <div class="story-card"><p class="eyebrow dark">Marmenio Collection</p><h2>Live your life</h2><p>ჩვენის კოლექცია შექმნილია განსაკუთრებული მომენტებისთვის.</p><a href="contact.html">დაწვრილება</a></div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <p><strong>დაუვიწყარი ივენთი!</strong></p>
+  <footer class="marmenio-footer">
+    <div class="footer-inner">
+      <div><strong>MARMENIO</strong><p>საყვარელი აქსესუარები</p></div>
+      <div><strong>მენიუ</strong><a href="index.html">მთავარი</a><a href="contact.html">კონტაქტი</a></div>
+      <div><strong>რეგისტრაცია</strong><a href="registration.html">დარეგისტრირდი</a></div>
+      <div><strong>დაგვიკავშირდით</strong><p>+995 555 12 34 56</p></div>
     </div>
   </footer>
-</div>
-<script src="bootstrap/bootstrap.bundle.min.js"></script>
+
+  <script>
+    const toggle=document.querySelector('.menu-toggle'),nav=document.querySelector('.main-nav');
+    toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',open);});
+  </script>
 </body>
 </html>
